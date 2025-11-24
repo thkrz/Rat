@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "SDI12Term")(type "KiCad")(uri "${KIPRJMOD}/SDI12Term.pretty")(options "")(descr ""))
+)
