@@ -1,0 +1,4 @@
+C,0.1uF 25V 2.54,C320C104K3R5TA,https://www.mouser.de/ProductDetail/KEMET/C320C104K3R5TA
+C,22pF 25V 2.54mm,C315C220J3G5TA,https://www.mouser.de/ProductDetail/KEMET/C315C220J3G5TA
+C,1uF 25V 2.54mm,C315C105K3R5TA,https://www.mouser.de/ProductDetail/KEMET/C315C105K3R5TA
+C,10uF 25V 2.54mm,C324C106K3R5TA7301,https://www.mouser.de/ProductDetail/KEMET/C324C106K3R5TA7301
