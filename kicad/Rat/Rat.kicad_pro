@@ -736,7 +736,7 @@
         "uuid": "91dda452-9985-4be5-905c-71f5be143fcf"
       }
     ],
-    "used_designators": "BT1,J1-3,FB1,#PWR5-7,#PWR12,#PWR16-24,Y1-2,C3-16,D1-4,R1-17,U2-5",
+    "used_designators": "IC1-2,BT1,J1-3,FB1,#PWR5-7,#PWR10,#PWR12-14,#PWR16-24,Y1-2,C3-26,D1-4,R1-24,U2-6",
     "variants": []
   },
   "sheets": [
@@ -747,6 +747,10 @@
     [
       "b000d768-6665-4abb-a0e8-67bb217cca58",
       "Mirco-SD"
+    ],
+    [
+      "26647b07-1baa-40ad-8a56-8e9aa5336182",
+      "OPAMP"
     ]
   ],
   "text_variables": {},
