@@ -1,6 +1,6 @@
 {
   "board": {
-    "active_layer": 0,
+    "active_layer": 2,
     "active_layer_preset": "",
     "auto_track_width": true,
     "hidden_netclasses": [],
@@ -115,7 +115,32 @@
   },
   "open_jobsets": [],
   "project": {
-    "files": []
+    "files": [
+      {
+        "name": "Rat.kicad_sch",
+        "open": false,
+        "window": {
+          "display": 0,
+          "maximized": true,
+          "pos_x": 320,
+          "pos_y": 180,
+          "size_x": 1280,
+          "size_y": 720
+        }
+      },
+      {
+        "name": "Rat.kicad_pcb",
+        "open": false,
+        "window": {
+          "display": 0,
+          "maximized": true,
+          "pos_x": 0,
+          "pos_y": 0,
+          "size_x": 1260,
+          "size_y": 575
+        }
+      }
+    ]
   },
   "schematic": {
     "hierarchy_collapsed": [],

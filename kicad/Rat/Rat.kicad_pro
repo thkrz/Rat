@@ -736,7 +736,7 @@
         "uuid": "91dda452-9985-4be5-905c-71f5be143fcf"
       }
     ],
-    "used_designators": "IC1-2,BT1,J1-3,FB1,#PWR5-7,#PWR10,#PWR12-14,#PWR16-24,Y1-2,C3-26,D1-4,R1-24,U2-6",
+    "used_designators": "IC1-2,H1-4,BT1,J1-5,FB1,#PWR1-26,Y1-2,C1-26,D1-4,R1-24,U1-6",
     "variants": []
   },
   "sheets": [
@@ -751,6 +751,10 @@
     [
       "26647b07-1baa-40ad-8a56-8e9aa5336182",
       "OPAMP"
+    ],
+    [
+      "7eec265d-3f26-462a-80f6-d920400d9b51",
+      "OPAMP1"
     ]
   ],
   "text_variables": {},
