@@ -1,0 +1,6 @@
+(version 1)
+# IC1 (OPA2320, MSOP-10, 0.5 mm pitch) has only 0.2 mm between its own pads,
+# so the default 0.25 mm clearance cannot be met at its pins.
+(rule "IC1 fine pitch"
+	(constraint clearance (min 0.15mm))
+	(condition "A.intersectsCourtyard('IC1') || B.intersectsCourtyard('IC1')"))
