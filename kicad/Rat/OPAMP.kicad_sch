@@ -1495,10 +1495,6 @@
 					(reference "C17")
 					(unit 1)
 				)
-				(path "/91dda452-9985-4be5-905c-71f5be143fcf/7eec265d-3f26-462a-80f6-d920400d9b51"
-					(reference "C22")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -1578,10 +1574,6 @@
 			(project "Rat"
 				(path "/91dda452-9985-4be5-905c-71f5be143fcf/26647b07-1baa-40ad-8a56-8e9aa5336182"
 					(reference "C20")
-					(unit 1)
-				)
-				(path "/91dda452-9985-4be5-905c-71f5be143fcf/7eec265d-3f26-462a-80f6-d920400d9b51"
-					(reference "C25")
 					(unit 1)
 				)
 			)
@@ -1666,10 +1658,6 @@
 					(reference "R18")
 					(unit 1)
 				)
-				(path "/91dda452-9985-4be5-905c-71f5be143fcf/7eec265d-3f26-462a-80f6-d920400d9b51"
-					(reference "R23")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -1748,10 +1736,6 @@
 			(project "Rat"
 				(path "/91dda452-9985-4be5-905c-71f5be143fcf/26647b07-1baa-40ad-8a56-8e9aa5336182"
 					(reference "R15")
-					(unit 1)
-				)
-				(path "/91dda452-9985-4be5-905c-71f5be143fcf/7eec265d-3f26-462a-80f6-d920400d9b51"
-					(reference "R20")
 					(unit 1)
 				)
 			)
@@ -1835,10 +1819,6 @@
 					(reference "C19")
 					(unit 1)
 				)
-				(path "/91dda452-9985-4be5-905c-71f5be143fcf/7eec265d-3f26-462a-80f6-d920400d9b51"
-					(reference "C24")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -1920,10 +1900,6 @@
 					(reference "C18")
 					(unit 1)
 				)
-				(path "/91dda452-9985-4be5-905c-71f5be143fcf/7eec265d-3f26-462a-80f6-d920400d9b51"
-					(reference "C23")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -2002,10 +1978,6 @@
 			(project "Rat"
 				(path "/91dda452-9985-4be5-905c-71f5be143fcf/26647b07-1baa-40ad-8a56-8e9aa5336182"
 					(reference "R17")
-					(unit 1)
-				)
-				(path "/91dda452-9985-4be5-905c-71f5be143fcf/7eec265d-3f26-462a-80f6-d920400d9b51"
-					(reference "R22")
 					(unit 1)
 				)
 			)
@@ -2090,10 +2062,6 @@
 					(reference "R16")
 					(unit 1)
 				)
-				(path "/91dda452-9985-4be5-905c-71f5be143fcf/7eec265d-3f26-462a-80f6-d920400d9b51"
-					(reference "R21")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -2174,10 +2142,6 @@
 			(project "Rat"
 				(path "/91dda452-9985-4be5-905c-71f5be143fcf/26647b07-1baa-40ad-8a56-8e9aa5336182"
 					(reference "J4")
-					(unit 1)
-				)
-				(path "/91dda452-9985-4be5-905c-71f5be143fcf/7eec265d-3f26-462a-80f6-d920400d9b51"
-					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -2370,10 +2334,6 @@
 					(reference "IC1")
 					(unit 1)
 				)
-				(path "/91dda452-9985-4be5-905c-71f5be143fcf/7eec265d-3f26-462a-80f6-d920400d9b51"
-					(reference "IC2")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -2455,10 +2415,6 @@
 					(reference "C21")
 					(unit 1)
 				)
-				(path "/91dda452-9985-4be5-905c-71f5be143fcf/7eec265d-3f26-462a-80f6-d920400d9b51"
-					(reference "C26")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -2537,10 +2493,6 @@
 			(project "Rat"
 				(path "/91dda452-9985-4be5-905c-71f5be143fcf/26647b07-1baa-40ad-8a56-8e9aa5336182"
 					(reference "R19")
-					(unit 1)
-				)
-				(path "/91dda452-9985-4be5-905c-71f5be143fcf/7eec265d-3f26-462a-80f6-d920400d9b51"
-					(reference "R24")
 					(unit 1)
 				)
 			)

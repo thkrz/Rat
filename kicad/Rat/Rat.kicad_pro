@@ -178,6 +178,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -189,6 +190,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -200,6 +202,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -518,6 +521,7 @@
       "pin_to_pin": "warning",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -582,7 +586,7 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
+    "net_colors": {},
     "netclass_assignments": {
       "+12V": [
         "PWR"
@@ -736,7 +740,7 @@
         "uuid": "91dda452-9985-4be5-905c-71f5be143fcf"
       }
     ],
-    "used_designators": "IC1-2,H1-4,BT1,J1-5,FB1,#PWR1-26,Y1-2,C1-26,D1-4,R1-24,U1-6",
+    "used_designators": "#PWR1-27,BT1,C1-26,D1-4,FB1,H1-4,IC1-2,J1-5,R1-24,U1-6,Y1-2",
     "variants": []
   },
   "sheets": [
@@ -751,10 +755,6 @@
     [
       "26647b07-1baa-40ad-8a56-8e9aa5336182",
       "OPAMP"
-    ],
-    [
-      "7eec265d-3f26-462a-80f6-d920400d9b51",
-      "OPAMP1"
     ]
   ],
   "text_variables": {},
